@@ -1,10 +1,6 @@
-![final main](https://user-images.githubusercontent.com/44192757/107408787-c4e69900-6b4e-11eb-8021-0b3b129449e7.gif)
-
-### <a href="https://github.com/codestates/Mentor-To-Mentee-client/wiki/UI-Design" target="_blank">시간이 없으시다면 서비스 시연 링크 클릭 👫!</a>
-
 ![image](https://user-images.githubusercontent.com/44192757/107408956-f95a5500-6b4e-11eb-8568-119061429c05.png)
 
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F2e82964c-473f-4602-bff4-d5f5f39b21a4%2FUntitled.png?table=block&id=547fc80b-8503-4cf4-bf23-934070b12133&spaceId=e14a5112-d083-4015-b0b5-1c50ea50f51f&width=3940&userId=505f5c27-9d71-4cf4-8174-1ef8968c448d&cache=v2)
+### <a href="https://github.com/codestates/Mentor-To-Mentee-client/wiki/UI-Design" target="_blank">시간이 없으시다면 서비스 시연 링크 클릭 💥!</a>
 
 > **팀 명 :** Costival
 
@@ -20,6 +16,8 @@
 # Project
 
 ### 🎈MentorToMentee가 무엇인가요?
+
+![final main](https://user-images.githubusercontent.com/44192757/107408787-c4e69900-6b4e-11eb-8021-0b3b129449e7.gif)
 
 청년실업자가 약 100만명의 육박하는 시대입니다.<br>
 구직활동을 하는 사람이 가장 필요한 것이 무엇일까요?<br>
