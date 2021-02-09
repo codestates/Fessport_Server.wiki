@@ -1,41 +1,41 @@
+# Welcome to Fessport! ✈️
+
 ![image](https://user-images.githubusercontent.com/44192757/107408956-f95a5500-6b4e-11eb-8568-119061429c05.png)
 
 ### <a href="https://github.com/codestates/Mentor-To-Mentee-client/wiki/UI-Design" target="_blank">시간이 없으시다면 서비스 시연 링크 클릭 💥!</a>
 
-> **팀 명 :** Costival
+<br>
 
-> **프로젝트 명 :** Fessport
+## Project Intro
 
-> **프로젝트 형태 :** 수강생 프로젝트
+인터넷을 서핑하다 보면 수 많은 페스티벌 정보가 있지만, 안타깝게도 한 곳에서 모든 페스티벌 정보를 확인할 수 있는 곳은 없습니다. 또한, 가고싶은 페스티벌 티켓이 매진되어 중고거래를 하기 위해 이곳, 저곳 전전하는 것이 페스티벌을 즐기는 사람들의 현실입니다! 
 
-> **팀원 :** 이재원(최강), 강희석(희맹), 박정환(만능열쇠), 이종혁(미키)
+저희는 이러한 점을 개선하고자, **전 세계의 Festival 정보를 사용자에게 제공하고 사람들 간의 중고거래를 통해 페스티벌 티켓 중고거래라는 플랫폼을 형성하며 동행 게시판을 통해 페스티벌을 한층 더 즐길 수 있는 서비스**를 만들었습니다.
+
+코로나로 인해 답답한 일상을 보내는 당신, **Fessport**를 통해 전 세계를 여행 다니며 페스티벌을 즐겨보세요!
 
 <br>
+
+## Team : Costival 
+
+### Back-End
+
+#### 강희석 
+
+<a href=https://github.com/dktkwhdk1>
+<img src="https://img.shields.io/badge/GITHUB-lightgrey??&logoWidth=40&style=for-the-badge&logo=github&logoColor=white"/><img src="https://img.shields.io/badge/dktkwhdk1-blue??logoWidth=40&logoWidth=40&style=for-the-badge"/>
+</a>
+
 <br>
-                                                                 
+                                                           
 # Project
 
-### 🎈MentorToMentee가 무엇인가요?
+## Main Overview
 
 ![final main](https://user-images.githubusercontent.com/44192757/107408787-c4e69900-6b4e-11eb-8021-0b3b129449e7.gif)
 
-청년실업자가 약 100만명의 육박하는 시대입니다.<br>
-구직활동을 하는 사람이 가장 필요한 것이 무엇일까요?<br>
-자신이 취업하고 싶은 분야의 현직자가 말해주는 <br>
-현실적인 조언일 것이라고 생각됩니다.<br>
-현직자의 조언으로 인해, 구직자는 자신이 앞으로 나아가야할<br>
-방향을 정하는데 도움을 받을 수 있기 때문이죠!<br><br>
-저희는 이러한 가치를 실현하고자, Mentor To Mentee라는 서비스를 개발했습니다.<br>
-Mentor To Mentee는 이름에서 느껴지듯이 멘토와 멘티를 이어주는 서비스이며<br>
-멘티는 언제든지 자신이 원하는 멘토에게 고민 또는 질문을 남길 수 있습니다.<br>
-또한 멘토 정보는 실시간으로 업데이트 되고 있기 때문에,<br>
-한 명의 멘토가 아닌 여러명의 멘토의 답변을 받아 볼 수 있습니다.<br><br>
-아직도 취직에 대한 불안함과 두려움을 가진 당신!<br>
-해당 분야에서 올바른 방향으로 성장하는 그 날까지<br>
-저희 Mentor To Mentee가 그 옆을 지키도록 하겠습니다. 🤗
-
 <br>
  
-### 🎈MentorToMentee는 이렇게 만들어졌습니다!
+## Stack
 
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F311d6fa7-9bc7-4ad8-9a77-650ed62baa24%2F_2021-02-09_16-26-20.png?table=block&id=a8b26730-b456-400b-be82-e500c42d5be3&spaceId=e14a5112-d083-4015-b0b5-1c50ea50f51f&width=3940&userId=505f5c27-9d71-4cf4-8174-1ef8968c448d&cache=v2)
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/b906f1ac-0eea-4843-bf88-d4163b4efd7a/_2021-02-02_06-10-54.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210209%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210209T184204Z&X-Amz-Expires=86400&X-Amz-Signature=20abbf6f23fe8222bed116ae6d08a72ded1fe69d932186327a651ab91dc77c5d&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22_2021-02-02_06-10-54.png%22)
