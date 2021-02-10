@@ -23,7 +23,7 @@
 #### 강희석 
 
 <a href=https://github.com/dktkwhdk1>
-<img src="https://img.shields.io/badge/GITHUB-lightgrey??&logoWidth=40&style=for-the-badge&logo=github&logoColor=white"/><img src="https://img.shields.io/badge/dktkwhdk1-blue??logoWidth=40&logoWidth=40&style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GITHUB-lightgrey??&logoWidth=30&style=for-the-badge&logo=github&logoColor=white"/><img src="https://img.shields.io/badge/dktkwhdk1-blue??logoWidth=40&logoWidth=40&style=for-the-badge"/>
 </a>
 
 <br>
