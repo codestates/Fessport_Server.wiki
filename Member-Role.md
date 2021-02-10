@@ -6,6 +6,8 @@
 
 --- 
 
+## Detail
+
 <details>
 <summary>이재원 [Team Leader]</summary>
 
