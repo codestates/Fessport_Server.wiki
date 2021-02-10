@@ -20,30 +20,22 @@
 
 ### Front-End
 
-- #### 박정환
-
-<a href=https://github.com/dktkwhdk1>
-<img src="https://img.shields.io/badge/GITHUB-lightgrey??&logoWidth=30&style=for-the-badge&logo=github&logoColor=white"/><img src="https://img.shields.io/badge/hareguu89-blue??logoWidth=40&logoWidth=40&style=for-the-badge"/>
+<a href=https://github.com/hareguu89>
+<img src="https://img.shields.io/badge/GITHUB-lightgrey??&logoWidth=30&style=for-the-badge&logo=github&logoColor=white"/><img src="https://img.shields.io/badge/hareguu89 박정환-blue??logoWidth=40&logoWidth=40&style=for-the-badge"/>
 </a>
 
-#### 이종혁
-
-<a href=https://github.com/dktkwhdk1>
-<img src="https://img.shields.io/badge/GITHUB-lightgrey??&logoWidth=30&style=for-the-badge&logo=github&logoColor=white"/><img src="https://img.shields.io/badge/MarkLeemee-blue??logoWidth=40&logoWidth=40&style=for-the-badge"/>
+<a href=https://github.com/MarkLeemee>
+<img src="https://img.shields.io/badge/GITHUB-lightgrey??&logoWidth=30&style=for-the-badge&logo=github&logoColor=white"/><img src="https://img.shields.io/badge/MarkLeemee 이종혁-blue??logoWidth=40&logoWidth=40&style=for-the-badge"/>
 </a>
 
 ### Back-End
 
-#### 강희석 
-
 <a href=https://github.com/dktkwhdk1>
-<img src="https://img.shields.io/badge/GITHUB-lightgrey??&logoWidth=30&style=for-the-badge&logo=github&logoColor=white"/><img src="https://img.shields.io/badge/dktkwhdk1-blue??logoWidth=40&logoWidth=40&style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GITHUB-lightgrey??&logoWidth=30&style=for-the-badge&logo=github&logoColor=white"/><img src="https://img.shields.io/badge/dktkwhdk1 강희석-blue??logoWidth=40&logoWidth=40&style=for-the-badge"/>
 </a>
 
-#### 이재원(Team Leader)
-
-<a href=https://github.com/dktkwhdk1>
-<img src="https://img.shields.io/badge/GITHUB-lightgrey??&logoWidth=30&style=for-the-badge&logo=github&logoColor=white"/><img src="https://img.shields.io/badge/jw3419-blue??logoWidth=40&logoWidth=40&style=for-the-badge"/>
+<a href=https://github.com/jw3419>
+<img src="https://img.shields.io/badge/GITHUB-lightgrey??&logoWidth=30&style=for-the-badge&logo=github&logoColor=white"/><img src="https://img.shields.io/badge/jw3419 이재원-blue??logoWidth=40&logoWidth=40&style=for-the-badge"/>
 </a>
 
 <br>
