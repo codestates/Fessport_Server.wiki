@@ -18,6 +18,20 @@
 
 ## Team : Costival 
 
+### Front-End
+
+- #### 박정환
+
+<a href=https://github.com/dktkwhdk1>
+<img src="https://img.shields.io/badge/GITHUB-lightgrey??&logoWidth=30&style=for-the-badge&logo=github&logoColor=white"/><img src="https://img.shields.io/badge/hareguu89-blue??logoWidth=40&logoWidth=40&style=for-the-badge"/>
+</a>
+
+#### 이종혁
+
+<a href=https://github.com/dktkwhdk1>
+<img src="https://img.shields.io/badge/GITHUB-lightgrey??&logoWidth=30&style=for-the-badge&logo=github&logoColor=white"/><img src="https://img.shields.io/badge/MarkLeemee-blue??logoWidth=40&logoWidth=40&style=for-the-badge"/>
+</a>
+
 ### Back-End
 
 #### 강희석 
@@ -26,11 +40,15 @@
 <img src="https://img.shields.io/badge/GITHUB-lightgrey??&logoWidth=30&style=for-the-badge&logo=github&logoColor=white"/><img src="https://img.shields.io/badge/dktkwhdk1-blue??logoWidth=40&logoWidth=40&style=for-the-badge"/>
 </a>
 
+#### 이재원(Team Leader)
+
+<a href=https://github.com/dktkwhdk1>
+<img src="https://img.shields.io/badge/GITHUB-lightgrey??&logoWidth=30&style=for-the-badge&logo=github&logoColor=white"/><img src="https://img.shields.io/badge/jw3419-blue??logoWidth=40&logoWidth=40&style=for-the-badge"/>
+</a>
+
 <br>
                                                            
-# Project
-
-## Main Overview
+## Project Overview
 
 ![final main](https://user-images.githubusercontent.com/44192757/107408787-c4e69900-6b4e-11eb-8021-0b3b129449e7.gif)
 
