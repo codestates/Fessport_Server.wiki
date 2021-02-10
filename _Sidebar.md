@@ -3,7 +3,7 @@
 
 #### Team
   * [Member Role](https://github.com/codestates/Fessport_Server/wiki)
-  * [Team Rules](https://github.com/codestates/Fessport_Server/wiki)
+  * [Team Rules](https://github.com/codestates/Fessport_Server/wiki/Team-Rule)
 
 #### Project
   * [Flow chart](https://github.com/codestates/Fessport_Server/wiki)
