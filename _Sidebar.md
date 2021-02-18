@@ -9,5 +9,5 @@
   * [Flow Chart](https://github.com/codestates/Fessport_Server/wiki/Flow-Chart)
   * [Wire Frame](https://github.com/codestates/Fessport_Server/wiki/Wire-Frame)
   * [DB Schema](https://github.com/codestates/Fessport_Server/wiki/DB-Schema)
-  * [API doc](https://github.com/codestates/Fessport_Server/wiki)
+  * [API doc](https://app.gitbook.com/@fessport/s/fessport/)
   * [UI Design](https://github.com/codestates/Fessport_Server/wiki/UI-Design)
