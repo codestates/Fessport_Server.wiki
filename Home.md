@@ -57,4 +57,4 @@ Fessport를 통해 전 세계를 여행 다니며 페스티벌을 즐겨보세�
  
 ## Stack
 
-![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/b906f1ac-0eea-4843-bf88-d4163b4efd7a/_2021-02-02_06-10-54.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210209%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210209T184204Z&X-Amz-Expires=86400&X-Amz-Signature=20abbf6f23fe8222bed116ae6d08a72ded1fe69d932186327a651ab91dc77c5d&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22_2021-02-02_06-10-54.png%22)
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/69a872b4-a6d6-4114-88a3-82459c2c23a0/_2021-02-19__2.31.10.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210219%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210219T053235Z&X-Amz-Expires=86400&X-Amz-Signature=22914dbe68b52c2d6b6ea777245fe22f84e09f678e26d17cabb780470b692c63&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22_2021-02-19__2.31.10.png%22)
