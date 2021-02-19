@@ -58,16 +58,26 @@
   - API
 
 #### [클라이언트]
-
+- Fessport CI
+- Deployment
+  - HTTPS 환경 배포 (AWS S3 & Route53 & Cloudfront)
 - Navigation bar 
-  - Sign-In / Sign-Up / Sign-Out Modal 창
+  - 반응형 디자인 및 슬라이드 버튼 구현
+- 로그인, 회원가입
+  - Modal 창을 통해 구현
+  - React-spring - 모달 애니메이션
 - 동행 페이지
   - 페스티벌 별 게시판 필터링
   - Companion (동행)
   - 코멘트 기능
+  - 반응형 디자인 
 - 사고 팔기 페이지 
   - 페스티벌 별 게시판 필터링
   - 코멘트  기능
+  - 반응형 디자인 
+- 리뷰 페이지
+  - 키보드 이벤트 - 모달창내에 이미지 선택
+  - 반응형 디자인 
 - 포스팅 페이지
   - 페스티벌 별 카테고리 선택 작성
 - Redux-saga Business logic 
@@ -119,10 +129,7 @@
   - 'Badge challenge' 구현
 - Wish List Page
   - 페스티벌 & 아티스트 ‘like’ 리스트 출력
-- Navi Bar
-  - 반응형 디자인 및 슬라이드 버튼 구현
-- Deploy
-  - HTTPS 환경 배포 (AWS S3 & Cloudfront)
+
 
 </details>
 
