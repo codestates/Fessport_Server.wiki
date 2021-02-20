@@ -14,6 +14,8 @@
 
 ### Wish List page
 
+![wishlist](https://user-images.githubusercontent.com/44192757/108587516-59df6280-7397-11eb-83c0-43b01c6bb708.gif)
+
 ### Companion page
 
 ### Buy & Sell page
