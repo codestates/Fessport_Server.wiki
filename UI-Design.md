@@ -1,5 +1,7 @@
 ### Main Page
 
+![final main](https://user-images.githubusercontent.com/44192757/107408787-c4e69900-6b4e-11eb-8021-0b3b129449e7.gif)
+
 ### Festival List page
 
 ### Festival Detail page
