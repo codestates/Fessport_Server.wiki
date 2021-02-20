@@ -6,7 +6,7 @@
 
 <br>
 
-## Project Intro
+## <span style="color:red">Project Intro</span>
 
 인터넷을 서핑하다 보면 수 많은 페스티벌 정보가 있지만,<br>
 안타깝게도 한 곳에서 모든 페스티벌 정보를 확인할 수 있는 곳은 없습니다.<br>
