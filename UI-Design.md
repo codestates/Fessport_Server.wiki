@@ -4,9 +4,19 @@
 
 ### Festival List page
 
+![festivallist](https://user-images.githubusercontent.com/44192757/108587868-81cfc580-7399-11eb-8666-669044bb2730.gif)
+
 ### Festival Detail page
 
-### Artist page
+![festivaldetail](https://user-images.githubusercontent.com/44192757/108587895-afb50a00-7399-11eb-9f10-fbb7a9e8ddd3.gif)
+
+### Artist List page
+
+![artistlist](https://user-images.githubusercontent.com/44192757/108587873-8bf1c400-7399-11eb-8205-64e295f49d8f.gif)
+
+### Artist Detail page
+
+![artistdetail](https://user-images.githubusercontent.com/44192757/108587891-ab88ec80-7399-11eb-9542-a16f3a972607.gif)
 
 ### My Fessport page
 
