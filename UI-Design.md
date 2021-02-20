@@ -1,6 +1,6 @@
 ### Main Page
 
-![final main](https://user-images.githubusercontent.com/44192757/107408787-c4e69900-6b4e-11eb-8021-0b3b129449e7.gif)
+![main](https://user-images.githubusercontent.com/44192757/108588177-256da580-739b-11eb-8689-1b6fb84251ef.gif)
 
 ### Festival List page
 
