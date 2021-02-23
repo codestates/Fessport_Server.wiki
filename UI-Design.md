@@ -32,3 +32,4 @@
 ### Buy & Sell page
 
 ### Review Page
+![Review](https://user-images.githubusercontent.com/69840717/108803991-77067200-75df-11eb-8a3f-84e7442b2581.gif)
