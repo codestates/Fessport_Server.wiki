@@ -26,8 +26,9 @@
 
 ![wishlist](https://user-images.githubusercontent.com/44192757/108587516-59df6280-7397-11eb-83c0-43b01c6bb708.gif)
 
-### Companion page
+### Login
 
+![Login](https://user-images.githubusercontent.com/69840717/108803220-7c62bd00-75dd-11eb-9237-5d7ae4c2d460.gif)
 ### Buy & Sell page
 
 ### Review Page
